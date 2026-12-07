@@ -20,7 +20,9 @@ assets/installer.jpg  the installer screenshot from patina's docs/screenshots/
 assets/photocraft.jpg PhotoCraft's photocraft-filters.jpg (storytold/photocraft, MIT OR Apache-2.0; the painting is public domain)
 assets/press/         the press kit's files: the marks from patina's branding/export/ (and the light
                       wordmark as a 1024 px PNG), the screenshots of patina's docs/screenshots/ as JPG,
-                      the same screens in a laptop (mockup-*.jpg, drawn for this page) and thumbs/
+                      the same screens in a laptop (mockup-*.jpg, drawn for this page) and thumbs/;
+                      screenshot-elitebook.jpg is the maintainer's from an HP EliteBook 845 G7 (0.1.0-alpha.17),
+                      the user's name blurred
 ```
 
 ## Preview
@@ -37,6 +39,11 @@ Opening `index.html` directly works too, but browsers block the font preloads on
 `.github/workflows/pages.yml` publishes `main` to GitHub Pages on every push, as is. Once,
 in Settings → Pages, set Source to "GitHub Actions". The site is at
 https://patina-os.github.io/landing/.
+
+GitHub Pages lets browsers keep `assets/site.css` for ten minutes, so both pages link it
+with a version (`site.css?v=…`): change that version in `index.html` and
+`press/index.html` whenever the stylesheet changes. The press page's status line names
+the current release; update it with each one.
 
 ## Keeping it in step with patina
 
