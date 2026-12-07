@@ -40,6 +40,11 @@ Opening `index.html` directly works too, but browsers block the font preloads on
 in Settings → Pages, set Source to "GitHub Actions". The site is at
 https://patina-os.github.io/landing/.
 
+GitHub Pages lets browsers keep `assets/site.css` for ten minutes, so both pages link it
+with a version (`site.css?v=…`): change that version in `index.html` and
+`press/index.html` whenever the stylesheet changes. The press page's status line names
+the current release; update it with each one.
+
 ## Keeping it in step with patina
 
 - The colours are aurora's light palette (`themes/aurora/theme.yaml`, the `light:` block).
