@@ -20,7 +20,9 @@ assets/installer.jpg  the installer screenshot from patina's docs/screenshots/
 assets/photocraft.jpg PhotoCraft's photocraft-filters.jpg (storytold/photocraft, MIT OR Apache-2.0; the painting is public domain)
 assets/press/         the press kit's files: the marks from patina's branding/export/ (and the light
                       wordmark as a 1024 px PNG), the screenshots of patina's docs/screenshots/ as JPG,
-                      the same screens in a laptop (mockup-*.jpg, drawn for this page) and thumbs/
+                      the same screens in a laptop (mockup-*.jpg, drawn for this page) and thumbs/;
+                      screenshot-elitebook.jpg is the maintainer's from an HP EliteBook 845 G7 (0.1.0-alpha.17),
+                      the user's name blurred
 ```
 
 ## Preview
