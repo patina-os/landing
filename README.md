@@ -9,6 +9,7 @@ Google Fonts. Everything it loads is in this repository.
 
 ```text
 index.html            the page
+press/index.html      the press kit: descriptions, facts, logos, screenshots and mockups
 assets/site.css       aurora's light palette, the layout, the self-hosted fonts
 assets/site.js        kortex's diagrams (the hero's, the models, the palette beside the panel), the contour lines and the rings around the wordmark (nothing talks to a server)
 assets/fonts/         Sora, Source Sans 3 and JetBrains Mono (latin, latin-ext), with their OFL licences
@@ -17,6 +18,9 @@ assets/kortex-*.svg   kortex's diagrams as animated SVGs, light and dark, for pa
 assets/welcome.jpg    the welcome at a first login, from patina's desktop workflow
 assets/installer.jpg  the installer screenshot from patina's docs/screenshots/
 assets/photocraft.jpg PhotoCraft's photocraft-filters.jpg (storytold/photocraft, MIT OR Apache-2.0; the painting is public domain)
+assets/press/         the press kit's files: the marks from patina's branding/export/ (and the light
+                      wordmark as a 1024 px PNG), the screenshots of patina's docs/screenshots/ as JPG,
+                      the same screens in a laptop (mockup-*.jpg, drawn for this page) and thumbs/
 ```
 
 ## Preview
