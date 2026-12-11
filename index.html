@@ -54,7 +54,7 @@
 
     <figure class="a-shot">
       <div class="a-shot-frame"><img src="assets/welcome.jpg" alt="patina's welcome at the first login: a terminal window with the patina wordmark, the first keys, Windows+A among them to ask kortex, and a menu that starts with the basic onboarding, beside btop's system monitor, on the dark desktop" width="1600" height="900"></div>
-      <figcaption><b>Your first login.</b> patina's welcome, a short guided setup in the terminal, sets up your AI agent, connects your Nextcloud and your passwords, and adds more apps, one question at a time. It opens at every login until you turn it off, and stays in the start menu. A fresh install, in dark mode; the screenshot is unedited.</figcaption>
+      <figcaption><b>Your first login.</b> patina's welcome, a short guided setup in the terminal, sets up your AI agent, your Nextcloud, passwords, mail and git, pairs your phone over your own Wi-Fi with no account and no cloud, and adds more apps, one question at a time. At work, it takes one setup file from your team, with your company's Nextcloud, mail and VPN filled in. It opens at every login until you turn it off, and stays in the start menu. A fresh install, in dark mode; the screenshot is unedited.</figcaption>
     </figure>
   </div>
 
@@ -164,13 +164,13 @@
       <h2>The same patina on ARM laptops.</h2>
       <p class="a-intro">No separate ARM edition and no cut-down version: the same apps and look, for x86-64 PCs and 64-bit ARM. The ARM installer is built and boot-tested with every change, next to the PC one, and is out now for its first installs on ARM laptops.</p>
       <ol class="a-arm">
-        <li class="ready"><span class="when">Today</span><h3>PCs and virtual machines</h3><p>x86-64 with the installer; 64-bit ARM on Debian with one command.</p></li>
-        <li class="next"><span class="when">First installs</span><h3>Snapdragon X Elite laptops</h3><p>The installer starts the ThinkPad T14s Gen 6 and the Yoga Slim 7x from a USB stick. <a href="https://github.com/patina-os/patina/releases/latest/download/patina-arm64.hybrid.iso">Get the ARM image</a> and follow the <a href="https://github.com/patina-os/patina/blob/main/docs/x-elite-run.md" target="_blank" rel="noopener">test guide</a>.</p></li>
-        <li class="next"><span class="when">Next</span><h3>Raspberry Pi 4</h3><p>From Debian's own Raspberry Pi image.</p></li>
+        <li class="ready"><span class="when">Today</span><h3>PCs and virtual machines</h3><p>x86-64 with the installer; 64-bit ARM with the ARM installer or on Debian with one command, in UTM on a Mac too.</p></li>
+        <li class="next"><span class="when">First installs</span><h3>Snapdragon laptops</h3><p>The ARM installer starts the ThinkPad T14s Gen 6, the Yoga Slim 7x, the Dell XPS 13 9345 and the ThinkPad X13s from a USB stick. <a href="https://github.com/patina-os/patina/releases/latest/download/patina-arm64.hybrid.iso">Get the ARM image</a> and follow the <a href="https://github.com/patina-os/patina/blob/main/docs/x-elite-run.md" target="_blank" rel="noopener">test guide</a>.</p></li>
+        <li class="next"><span class="when">First installs</span><h3>Raspberry Pi 4 and 5</h3><p>From Debian's own Raspberry Pi image, then one command. <a href="https://github.com/patina-os/patina/blob/main/devices/raspberry-pi-4/README.md" target="_blank" rel="noopener">How it goes</a>.</p></li>
         <li><span class="when">Later</span><h3>Snapdragon X2 Elite</h3><p>Once Debian's kernel supports the new chips.</p></li>
         <li><span class="when">Eventually</span><h3>Nvidia RTX Spark laptops</h3><p>Windows-only for now. patina follows as soon as Linux runs on them.</p></li>
       </ol>
-      <p class="a-arm-mac"><b>Apple Silicon Macs:</b> in a virtual machine today, with Debian 13 for ARM in <a href="https://mac.getutm.app/" target="_blank" rel="noopener">UTM</a> and patina's <a href="https://github.com/patina-os/patina#install" target="_blank" rel="noopener">install command</a>. Natively once Debian's own kernel supports these Macs; the Asahi Linux project is bringing that support to Linux.</p>
+      <p class="a-arm-mac"><b>Apple Silicon Macs:</b> in a virtual machine today, with patina's ARM installer in <a href="https://mac.getutm.app/" target="_blank" rel="noopener">UTM</a>, copy and paste included (<a href="https://github.com/patina-os/patina/blob/main/docs/vm-run.md#on-an-arm-computer" target="_blank" rel="noopener">the steps</a>). Natively once Debian's own kernel supports these Macs; the Asahi Linux project is bringing that support to Linux.</p>
     </div>
   </section>
 
@@ -239,7 +239,7 @@
       <ol class="a-steps">
         <li class="done"><span class="dot"></span><span class="when">Done</span><h3>On Debian 13</h3><p>Install Debian, run one command.</p></li>
         <li class="now"><span class="dot"></span><span class="when">Now</span><h3>The installer, preview</h3><p>Boot from USB, answer a few questions. Out now, on PCs and on Windows.</p></li>
-        <li><span class="dot"></span><span class="when">Next</span><h3>Tested on ARM</h3><p>The ARM installer is out. First reports from Snapdragon X Elite laptops, then the Raspberry Pi.</p></li>
+        <li><span class="dot"></span><span class="when">Next</span><h3>Tested on ARM</h3><p>The ARM installer is out. First reports from Snapdragon laptops and the Raspberry Pi.</p></li>
         <li><span class="dot"></span><span class="when">Then</span><h3>Version 0.1</h3><p>The first release for everyone.</p></li>
       </ol>
     </div>
@@ -278,7 +278,7 @@
           <p class="a-dl-links"><a href="https://github.com/patina-os/patina/releases/latest" target="_blank" rel="noopener">Release notes</a> · <a href="https://github.com/patina-os/patina/releases/latest/download/SHA256SUMS">SHA256SUMS</a></p>
         </div>
       </div>
-      <p class="a-try-note">On ARM, an Apple Silicon Mac included: install Debian 13 for ARM, then run patina's <a href="https://github.com/patina-os/patina#install" target="_blank" rel="noopener">install command</a>. For Snapdragon X Elite laptops, the <a href="https://github.com/patina-os/patina/releases/latest/download/patina-arm64.hybrid.iso">ARM installer image</a> is out for its first installs.</p>
+      <p class="a-try-note">On ARM, the <a href="https://github.com/patina-os/patina/releases/latest/download/patina-arm64.hybrid.iso">ARM installer image</a> is out for its first installs: on Snapdragon laptops and in UTM on an Apple Silicon Mac. On a Raspberry Pi, install Debian's own Pi image, then run patina's <a href="https://github.com/patina-os/patina#install" target="_blank" rel="noopener">install command</a>.</p>
     </div>
   </section>
 
